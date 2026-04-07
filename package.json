@@ -1,0 +1,25 @@
+{
+  "name": "merge-arrays-ts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Merge three pre-sorted integer collections without using sort",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "typescript",
+    "merge",
+    "algorithm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.3",
+    "@types/node": "^22.7.4"
+  }
+}
